@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://eoccg67m42an"]
+
+[ext_resource type="Texture2D" uid="uid://b7rhtttevhxtj" path="res://characters/ground_shadow.png" id="1_rsuno"]
+[ext_resource type="Texture2D" uid="uid://c81jbhdkvftxd" path="res://trees/Pixeled Tree.png" id="2_l7sa7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l3oha"]
+radius = 8.0
+
+[node name="Tree" type="StaticBody2D"]
+
+[node name="GroundShadow" type="Sprite2D" parent="."]
+modulate = Color(0.75502, 0.843881, 0.852214, 1)
+position = Vector2(0, -1)
+scale = Vector2(0.197115, 0.197115)
+texture = ExtResource("1_rsuno")
+
+[node name="PixeledTree" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -8)
+texture = ExtResource("2_l7sa7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_l3oha")

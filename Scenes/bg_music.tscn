@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cgrlxnn72e8sr"]
+
+[ext_resource type="AudioStream" uid="uid://c04y2iyyybc0q" path="res://Morning-Routine-Lofi-Study-Music(chosic.com).mp3" id="1_wrh0v"]
+
+[node name="BG Music" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_wrh0v")
+volume_db = -20.0
+autoplay = true
